@@ -2,13 +2,22 @@
 
 All notable changes to `ORM::Factory` are documented here.
 
-## 0.9.1
+## Unreleased
+
+### Changed
+
+- Inferring a factory's class name camelizes through `Text::Inflector`, which
+  is now a dependency. An acronym registered with
+  `Text::Inflector.inflections: { .acronym('API') }` keeps its case, so
+  `'api-key'` infers `APIKey`.
+
+## 0.9.1 - 2026-07-11
 
 ### Fixed
 
 - Silence `ORM::ActiveRecord` SQL logging in each `behave` worker through a `.behave` config file, so SQL log lines no longer corrupt a worker's JSON event stream in CI.
 
-## 0.9.0
+## 0.9.0 - 2026-06-24
 
 ### Added
 

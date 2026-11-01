@@ -1,6 +1,7 @@
 use v6.d;
 use ORM::Factory::Persistence;
 use ORM::Factory::Persistence::Generic;
+use Text::Inflector;
 
 unit class ORM::Factory;
 
@@ -78,7 +79,7 @@ class Sequence {
 }
 
 sub camelize(Str:D $name --> Str) {
-  $name.split(/<[\-_]>+/, :skip-empty).map(*.tc).join;
+  Text::Inflector.camelize($name.trans('_' => '-'));
 }
 
 sub resolve-class(Str:D $name --> Mu) {

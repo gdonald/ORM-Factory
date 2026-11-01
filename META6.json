@@ -6,7 +6,7 @@
   "perl": "6.d",
   "authors": ["Greg Donald"],
   "auth": "zef:gdonald",
-  "depends": [],
+  "depends": ["Text::Inflector:auth<zef:gdonald>"],
   "build-depends": [],
   "test-depends": [
     "DBIish",

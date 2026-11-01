@@ -1,0 +1,18 @@
+use v6.d;
+use lib 'lib';
+use Test;
+use Text::Inflector;
+use ORM::Factory;
+
+plan 2;
+
+Text::Inflector.inflections: { .acronym('API') };
+
+ORM::Factory.set-allow-class-lookup(False);
+define {
+  .factory: 'api-key', { ; };
+  .factory: 'api_token', { ; };
+};
+
+is ORM::Factory.factory-by-name('api-key').class-name, 'APIKey',     'a factory class name keeps an acronym the app registers with Text::Inflector';
+is ORM::Factory.factory-by-name('api_token').class-name, 'APIToken', 'an underscored factory name keeps the acronym';
