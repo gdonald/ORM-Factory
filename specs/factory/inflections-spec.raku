@@ -1,4 +1,3 @@
-use lib 'lib';
 use BDD::Behave;
 use Text::Inflector;
 use ORM::Factory;

@@ -1,7 +1,5 @@
-use lib 'lib';
 use BDD::Behave;
 use ORM::Factory;
-use lib 'specs/lib';
 use Factory::Test::Models;
 
 

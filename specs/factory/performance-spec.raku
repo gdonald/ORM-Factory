@@ -1,4 +1,3 @@
-use lib 'lib';
 use BDD::Behave;
 use ORM::Factory;
 use ORM::Factory::Persistence;

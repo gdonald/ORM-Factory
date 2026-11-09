@@ -324,7 +324,7 @@ sub run-once(Str:D :$name, Str:D :$url, Int :$parallel = 1,
   }
 
   if $run-prove6 {
-    my $prove = run 'prove6', '-Ilib', '-Ispecs/lib', 't';
+    my $prove = run 'prove6', '-Ilib', 't';
     return $prove.exitcode unless $prove.exitcode == 0;
   }
 

@@ -1,5 +1,5 @@
 use v6.d;
-use lib 'lib';
+use lib 'specs/lib';
 use Test;
 use ORM::Factory;
 use ORM::Factory::Persistence::Generic;

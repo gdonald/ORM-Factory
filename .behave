@@ -7,3 +7,7 @@
 # hyphenated env name does not propagate on every platform). SQL log lines
 # on a worker's stdout would otherwise corrupt its JSON event stream.
 %*ENV<DISABLE-SQL-LOG> = 'True';
+
+use BDD::Behave::Configuration;
+
+configure-behave -> $c { $c.lib('lib', 'specs/lib') };

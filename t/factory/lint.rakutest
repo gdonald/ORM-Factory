@@ -1,8 +1,7 @@
 use v6.d;
-use lib 'lib';
+use lib 'specs/lib';
 use Test;
 use ORM::Factory;
-use lib 'specs/lib';
 use Factory::Test::Models;
 publish-globals;
 use ORM::Factory::Persistence;

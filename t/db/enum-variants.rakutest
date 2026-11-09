@@ -1,4 +1,3 @@
-use lib 'lib';
 use lib 'specs/lib';
 use Test;
 use ORM::Factory;
