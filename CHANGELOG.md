@@ -2,7 +2,7 @@
 
 All notable changes to `ORM::Factory` are documented here.
 
-## Unreleased
+## 0.9.2 - 2026-12-07
 
 ### Changed
 
